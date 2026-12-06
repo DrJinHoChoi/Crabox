@@ -1,0 +1,70 @@
+[제목]
+기존 설비를 그대로 두고 '잇는다'는 건 현장에서 어떤 모습일까 | 스마트이어(SmartEar)
+
+[제목 후보]
+- 설비·시스템·사람이 이어진 공장의 하루 — 가상 시나리오로 보는 제조 운영
+- "설비는 그대로, 운영은 다르게" — 스마트이어가 그리는 제조 현장
+
+[본문]
+
+안녕하세요, 대구의 제조 AI 스타트업 스마트이어(SmartEar)입니다.
+
+스마트이어는 기존 장비·설비와 임직원을 AI 에이전트로 잇는 제조 운영 시스템을 만들어 가고 있습니다.
+"잇는다"는 말이 추상적으로 들릴 수 있어, 오늘은 그것이 현장에서 어떤 모습일 수 있는지 하나의 가상 시나리오로 그려 보려 합니다.
+
+※ 아래는 이해를 돕기 위한 가상의 예시이며, 실제 고객사 사례가 아닙니다.
+
+
+■ 지금의 하루: 정보는 있는데, 사람이 옮깁니다
+
+어느 중소 가공 공장의 아침을 떠올려 보겠습니다.
+
+- 야간에 한 설비가 몇 차례 멈췄다 다시 돌았습니다. 기록은 설비에 남아 있지만, 아침에 누군가 직접 확인하기 전까지는 아무도 모릅니다.
+- 생산팀장은 어제 실적을 모으려고 여러 화면과 엑셀을 오가며 숫자를 옮겨 적습니다.
+- 영업 담당자는 고객의 납기 문의에 답하려고 생산팀에 전화를 겁니다. 생산팀장은 회의 중입니다.
+
+정보는 이미 공장 곳곳에 있습니다. 다만 서로 이어져 있지 않아서, 사람이 직접 오가며 잇고 있을 뿐입니다.
+
+
+■ 이어진 하루: 정보가 사람을 찾아갑니다
+
+같은 공장에서, 설비는 그대로 두고 그 사이를 AI 에이전트가 잇는다면 어떨까요.
+
+- 설비가 반복해서 멈춘 기록을 에이전트가 정리해, 출근한 설비 담당자에게 "어젯밤 ○번 설비가 몇 차례 정지했습니다"라고 먼저 알립니다.
+- 어제 실적은 에이전트가 모아 생산팀장에게 요약해 둡니다. 팀장은 숫자를 옮기는 대신 원인을 봅니다.
+- 영업 담당자가 납기를 물으면, 에이전트가 현재 진행 상황을 바탕으로 답의 초안을 준비하고, 확인이 필요한 부분만 생산팀에 묻습니다.
+
+바뀐 것은 설비가 아니라 정보가 흐르는 길입니다.
+
+
+■ 이 그림에서 중요한 세 가지
+
+1. 설비를 바꾸지 않습니다
+   이미 가진 장비와 시스템에서 출발합니다. 큰 교체 투자 없이 시작할 수 있는 것이 핵심입니다.
+
+2. 판단은 사람이 합니다
+   에이전트는 정보를 모으고, 정리하고, 필요한 사람에게 전달합니다. 무엇을 할지는 현장을 아는 사람이 정합니다.
+
+3. 한 곳부터 잇습니다
+   공장 전체를 한 번에 바꾸지 않습니다. 가장 자주 끊기는 연결 하나에서 시작해, 효과를 확인하고 넓혀 갑니다.
+
+
+■ 우리 공장에서 가장 자주 끊기는 연결은 어디일까요?
+
+"설비 → 담당자", "생산 → 영업", "현장 → 관리" 중 어디에서 정보가 가장 자주 막히는지 떠올려 보세요.
+그 한 곳이 스마트이어가 함께 이어 볼 출발점입니다. 편하게 연락 주세요.
+
+스마트이어 주식회사(SmartEar Co., Ltd.)
+대구 · AI 에이전트 제조 운영 시스템
+문의 contact@smartear.co.kr
+
+
+[태그]
+#스마트이어 #SmartEar #제조운영시스템 #AI에이전트 #제조AX #제조AI #스마트팩토리 #설비연결 #중소제조기업 #대구AI스타트업 #대구제조기업 #경북제조기업 #업무자동화
+
+[LinkedIn — English summary]
+What does "connecting" existing equipment and people actually look like on a factory floor? SmartEar (스마트이어), a Daegu-based manufacturing AI startup, walks through a hypothetical day (not a client case).
+Today, information already exists across machines, systems and spreadsheets — but people carry it by hand: checking machine logs, copying numbers, phoning colleagues for delivery dates.
+With AI agents connecting what's already there, information finds the right person: overnight stoppages are flagged to the maintenance lead, yesterday's output is summarized for the production manager, and sales gets a draft answer on delivery status.
+Same equipment, people still decide — only the path information travels changes. Start with the one connection that breaks most often. contact@smartear.co.kr
+#ManufacturingAI #AIAgents #SmartFactory #Daegu
