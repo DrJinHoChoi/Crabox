@@ -1,0 +1,75 @@
+[제목]
+AI 에이전트 도입 전, 우리 공장이 먼저 확인할 다섯 가지 | 스마트이어(SmartEar)
+
+[제목 후보]
+- 제조기업 AI 에이전트 도입 체크리스트 5
+- "우리 공장도 AI 에이전트를 쓸 수 있을까?" 먼저 확인할 것들
+
+[본문]
+
+안녕하세요, 대구의 제조 AI 스타트업 스마트이어(SmartEar)입니다.
+
+AI 에이전트 이야기를 나누다 보면 대표님들께서 가장 먼저 물으시는 것이 있습니다.
+"우리 공장도 준비가 된 걸까요?"
+
+거창한 준비가 필요하지는 않습니다. 다만 시작하기 전에 확인해 두면 좋은 것들이 있습니다.
+오늘은 스마트이어가 현장과 이야기를 나눌 때 함께 살펴보는 다섯 가지를 정리했습니다.
+
+
+■ 1. 가장 자주 반복되는 일은 무엇인가요?
+
+AI 에이전트는 반복적이고 규칙이 있는 일에서 가장 먼저 효과가 납니다.
+견적서 작성, 실적 집계, 같은 문의에 대한 답변, 서류 정리처럼
+"매주 누군가 같은 방식으로 하고 있는 일"을 세 가지만 적어 보세요.
+
+
+■ 2. 그 일에 필요한 정보는 어디에 있나요?
+
+설비 화면, 업무 시스템, 엑셀 파일, 메일, 담당자의 기억.
+필요한 정보가 어디에 흩어져 있는지 알면, 무엇을 이어야 할지가 보입니다.
+정보가 꼭 깔끔하게 정리되어 있을 필요는 없습니다. 어디에 있는지만 알아도 출발점이 됩니다.
+
+
+■ 3. 정보가 가장 자주 끊기는 곳은 어디인가요?
+
+"설비 → 담당자", "생산 → 영업", "현장 → 관리" 중
+누군가 전화를 걸거나, 직접 가서 확인하거나, 숫자를 옮겨 적어야 하는 지점이 어디인지 떠올려 보세요.
+그곳이 AI 에이전트가 이어 줄 첫 번째 연결 후보입니다.
+
+
+■ 4. 최종 판단은 누가 하나요?
+
+AI 에이전트는 정보를 모으고 정리하고 전달하지만, 결정은 사람이 합니다.
+에이전트가 준비한 결과를 누가 확인하고 승인할지 미리 정해 두면,
+현장의 혼란 없이 자연스럽게 일에 녹아듭니다.
+
+
+■ 5. 무엇이 달라지면 "성공"인가요?
+
+"보고서 만드는 시간이 줄었다", "납기 문의에 바로 답할 수 있다"처럼
+현장이 체감할 수 있는 변화 하나를 정해 두세요.
+작게 시작해 그 변화를 확인한 뒤 넓혀 가는 것이 가장 현실적인 방법입니다.
+
+
+■ 다섯 가지를 다 채우지 못해도 괜찮습니다
+
+이 질문들은 시험이 아니라 대화의 출발점입니다.
+스마트이어는 기존 장비·설비와 임직원을 AI 에이전트로 잇는 제조 운영 시스템을 만들어 가고 있으며,
+현장의 장비, 데이터, 업무 흐름을 함께 살펴보는 것부터 시작합니다.
+
+우리 공장의 다섯 가지, 함께 정리해 보고 싶으시다면 편하게 연락 주세요.
+
+스마트이어 주식회사(SmartEar Co., Ltd.)
+대구 · AI 에이전트 제조 운영 시스템
+문의 contact@smartear.co.kr
+
+
+[태그]
+#스마트이어 #SmartEar #AI에이전트 #AI에이전트도입 #제조AX #제조AI #스마트팩토리 #제조운영시스템 #중소제조기업 #업무자동화 #대구AI스타트업 #대구제조기업 #체크리스트
+
+[LinkedIn — English summary]
+"Is our factory ready for AI agents?" SmartEar (스마트이어), a Daegu-based manufacturing AI startup, shares five questions to ask first.
+1) Which tasks repeat every week? 2) Where does the information for them live? 3) Where does information break down most often between machines, production, sales and management?
+4) Who makes the final call on what an agent prepares? 5) What single, tangible change would count as success?
+You don't need every answer — they're where the conversation starts. contact@smartear.co.kr
+#AIAgents #ManufacturingAI #SmartFactory #Daegu
