@@ -1,0 +1,80 @@
+[제목]
+새해 제조 AX 지원사업, 우리 공장은 무엇부터 볼까 | 스마트이어(SmartEar)
+
+[제목 후보]
+- 2027년 제조 AI 전환 지원사업 정리 — 대구·경북 중소 제조기업이 볼 것
+- "지원사업은 많은데 뭐가 맞는지 모르겠다"는 대표님께
+
+[본문]
+
+안녕하세요, 대구의 제조 AI 스타트업 스마트이어(SmartEar)입니다.
+
+대구·경북의 제조기업 대표님들과 이야기를 나누다 보면 자주 듣는 말이 있습니다.
+"AI 지원사업이 많다는데, 우리한테 맞는 게 뭔지 모르겠어요."
+
+새해를 앞두고, 공개된 기사들을 바탕으로 중소 제조기업이 눈여겨볼 만한 흐름을 정리했습니다.
+
+※ 아래 내용은 보도 기사를 바탕으로 한 정리입니다. 신청 자격·일정·지원 규모는 반드시 각 기관의 공식 공고에서 확인해 주세요.
+
+
+■ 1. 대기업 기술을 중소 공장에 — '상생형 AX선도모델'
+
+중소기업중앙회가 삼성전자, LG CNS, 메가존과 함께 '2027년 상생형 AX선도모델 구축사업'의 도입기업을 모집하고 있다고 보도됐습니다.
+대기업 등이 가진 AI 기술과 제조혁신 역량을 중소기업 현장에 이식하는 대·중소 상생협력 사업으로, 보도 기준 신청 마감은 2027년 1월 6일입니다.
+
+대구에서는 대구테크노파크가 현대위아, 다임리서치와 함께 2026년도 같은 유형 사업의 주관기관으로 선정된 바 있습니다.
+
+
+■ 2. 산업단지 단위의 AI 연결 — 'AX 실증산단'
+
+대구시는 산업단지 전체가 AI로 연결되는 중소벤처기업부의 'AX 실증산단' 공모에 힘을 쏟고 있으며, 성서산업단지를 AX 실증산단으로 조성하는 방향이 언급되고 있습니다.
+개별 공장을 넘어 산업단지 차원에서 데이터와 AI를 잇는 흐름입니다.
+
+
+■ 3. 지역 주도형 AI 대전환
+
+대구시는 중소벤처기업부의 '지역 주도형 AI 대전환 사업'에 선정돼 AI 솔루션 도입·활용과 인재 양성을 추진하고 있고,
+자동차·모빌리티 부품 산업에 AI를 적용하는 '대구 주도형 AI 대전환 프로젝트'도 진행 중인 것으로 보도됐습니다.
+
+
+■ 지원사업을 고르기 전에, 먼저 정리할 것
+
+지원사업의 이름은 매년 바뀌지만, 좋은 결과를 낸 공장들에는 공통점이 있습니다.
+"무엇을 AI로 바꾸고 싶은지"가 먼저 분명했다는 점입니다.
+
+- 우리 공장에서 가장 자주 반복되는 일은 무엇인가?
+- 그 일에 필요한 정보는 어디에 흩어져 있는가?
+- 설비, 생산, 영업, 관리 사이에서 정보가 가장 자주 끊기는 곳은 어디인가?
+
+이 세 가지가 정리되어 있으면, 어떤 지원사업이 우리 공장에 맞는지 훨씬 쉽게 보입니다.
+
+
+■ 스마트이어가 함께할 수 있는 것
+
+스마트이어는 기존 장비·설비와 임직원을 AI 에이전트로 잇는 제조 운영 시스템을 만들어 가고 있습니다.
+지원사업 신청 전, 우리 공장의 장비·데이터·업무 흐름을 함께 살펴보고 "무엇을 이을지"를 정리하는 일부터 도와드릴 수 있습니다.
+
+새해 AI 전환을 고민 중이시라면 편하게 연락 주세요.
+
+스마트이어 주식회사(SmartEar Co., Ltd.)
+대구 · AI 에이전트 제조 운영 시스템
+문의 contact@smartear.co.kr
+
+
+[참고 기사]
+- 메트로서울, 2027년 상생형 AX선도모델 구축사업 도입기업 모집 (2026.12.6)
+- 한국경제, 현대위아-다임리서치-대구TP 대중소 상생형 AX 선도모델 주관기관 선정 (2026.6)
+- 한국경제, [기고] 대구의 미래, 인공지능 전환(AX)으로 산업 판 바꾼다 (2026.3)
+- 한국경제, 대구 제조·IT 기업들, 생산라인에 AI 심는다 (2026.5)
+※ 게시 전 각 기관(중소기업중앙회, 대구시, 대구테크노파크) 공고에서 일정·자격을 다시 확인해 주세요.
+
+
+[태그]
+#스마트이어 #SmartEar #제조AX #AX지원사업 #상생형AX #스마트공장지원 #중소기업지원사업 #대구제조업 #경북제조업 #성서산단 #AI전환 #제조AI #대구AI스타트업
+
+[LinkedIn — English summary]
+New year, new manufacturing AX programs: SmartEar (스마트이어), a Daegu-based manufacturing AI startup, rounds up what small and mid-sized manufacturers in Daegu–Gyeongbuk might look at, based on press reports.
+Applications for the 2027 "win-win AX leading model" program — pairing large companies' AI capabilities with SME factories — were reported to close January 6, 2027; Daegu is also pursuing an AX demonstration industrial complex and region-led AI transformation projects.
+Before choosing a program, factories that did well first got clear on what to change: their most repetitive work, where its information lives, and where information breaks down.
+Always confirm eligibility and dates in the official notices. contact@smartear.co.kr
+#ManufacturingAX #SME #Daegu #AIAgents
